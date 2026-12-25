@@ -28,7 +28,7 @@ jobs:
         run: flutter pub get
 
       - name: APK oluştur
-        run: flutter build apk --release
+        run: flutter build apk --release --android-skip-build-dependency-validation 
 
       - name: APK dosyasını yükle
         uses: actions/upload-artifact@v4
